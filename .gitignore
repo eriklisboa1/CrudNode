@@ -1,0 +1,35 @@
+# ==============================
+# IGNORAR DEPENDÊNCIAS E BUILD
+# ==============================
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==============================
+# IGNORAR CONFIGURAÇÕES DO SISTEMA
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# IGNORAR ARQUIVOS DE IDE
+# ==============================
+.vscode/
+.idea/
+*.iml
+
+# ==============================
+# IGNORAR SISTEMAS DE DEPLOY / CACHE
+# ==============================
+*.pid
+*.seed
+*.tgz
+.tmp/
+.cache/
